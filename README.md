@@ -5,7 +5,20 @@
 
 **🔬 Scientific & Bioinformatics:** [🌐 Research Portfolio](https://lucacelebrano.me/) · [🛡️ CiteGuard Web](https://lucacelebrano.me/citeguard/) · [📄 Preprint v3 (Research Square)](https://doi.org/10.21203/rs.3.rs-11695210/v3) · [🆔 ORCID](https://orcid.org/0009-0007-0931-3555) · [🎓 Google Scholar](https://scholar.google.com/citations?user=-zijMuQAAAAJ) · [🤗 Hugging Face](https://huggingface.co/spatial-continuum-lab) · [📦 Bioconda (6 pkgs · 14 PRs)](https://github.com/bioconda/bioconda-recipes/pulls?q=is%3Apr+is%3Amerged+author%3ALukecele) · [🧬 nf-core/modules (9 PRs)](https://github.com/nf-core/modules/pulls?q=is%3Apr+is%3Amerged+author%3ALukecele)  
 **⛓️ Web3 & DeFi Infrastructure:** [🦙 DefiLlama (15 Merged PRs · 4 Core Repos)](https://github.com/pulls?q=org%3ADefiLlama+author%3ALukecele) · [📊 Arbitrage Inc. on DefiLlama](https://defillama.com/protocol/arbitrage-inc) · [🏛️ @arbincept Organization](https://github.com/arbincept) · [📈 RWA Stock Arbitrage](https://rwa-stock-arbitrage.vercel.app) · [🔷 viem (2 Merged PRs)](https://github.com/wevm/viem/pulls?q=is%3Apr+is%3Amerged+author%3ALukecele)  
+**🎮 Featured Live Game:** [Play Apex Mech Survivor 3D on Playgama](https://playgama.ai/play/h56tssx6cwboj5)<br>
 **📬 Direct Contact:** [✉️ luca.celebrano1@gmail.com](mailto:luca.celebrano1@gmail.com) · [💼 LinkedIn](https://www.linkedin.com/in/luca-celebrano/) · [✈️ Telegram (@lukeceleb)](https://t.me/lukeceleb) · 💬 Discord: `@albus2143`
+
+---
+
+## 🎮 Featured Game — Apex Mech Survivor 3D
+
+<p align="center">
+  <a href="https://playgama.ai/play/h56tssx6cwboj5">
+    <img src="https://img.shields.io/badge/PLAY_NOW-Apex_Mech_Survivor_3D-22d3ee?style=for-the-badge&logoColor=07111f&labelColor=0b1220" alt="Play Apex Mech Survivor 3D on Playgama">
+  </a>
+</p>
+
+A fast, mobile-ready 3D horde-survivor built with Three.js: pilot eight combat Mechs, combine temporary run upgrades with permanent Hangar progression, clear escalating stages, and compete on the global leaderboard. The live build supports desktop/mobile controls, adaptive graphics, rewarded ads, daily challenges, and nine languages.
 
 ---
 
