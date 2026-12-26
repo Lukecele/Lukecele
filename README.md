@@ -78,9 +78,10 @@ Exploratory *in silico* multiscale reaction-diffusion framework coupling histolo
 - **Web Frameworks & AI Tooling:** [**Angular**](https://github.com/angular/angular/pull/70986) (DevTools signal fix) · [**Hono**](https://github.com/honojs/hono/pull/5409) (middleware JSDoc/types) · **MCP Registries** ([TensorBlock #6956/#7658](https://github.com/TensorBlock/awesome-mcp-servers/pull/7658) · [ToolSDK #1619/#1745](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1745) · [Awesome-MCP-ZH #1182](https://github.com/yzfly/Awesome-MCP-ZH/pull/1182) · [Sagargupta16 #543](https://github.com/Sagargupta16/awesome-mcp-servers/pull/543)).
 
 <details>
-<summary><strong>More Projects — Interactive 3D WebGL Game, Web3/DeFi (@arbincept) & Full PR Archive</strong></summary>
+<summary><strong>More Projects — Interactive WebGL Games, Web3/DeFi (@arbincept) & Full PR Archive</strong></summary>
 
-### Interactive WebGL Game
+### Interactive WebGL Games
+- **[ROCHE LIMIT](https://github.com/Lukecele/roche-limit)** ([Play on Vercel](https://roche-limit-sage.vercel.app/) · [itch.io](https://luca-celebrano.itch.io/roche-limit)) — HTML5 galactic asteroid arena built with PixiJS 8, Rapier2D WASM physics, TypeScript & Vite (100 levels, Roche Limit slingshots, rogue-lite mutations & PWA).
 - **[Apex Mech Survivor 3D](https://playgama.ai/play/h56tssx6cwboj5)** — Mobile-ready 3D horde-survivor built with Three.js (8 Mechs, Hangar progression, global leaderboard, 9 languages).
 
 ### Web3 / On-Chain Systems (`@arbincept`) & Upstream PRs
