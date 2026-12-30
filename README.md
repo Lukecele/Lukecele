@@ -7,6 +7,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lucacelebrano.me-0f172a?style=flat-square&logo=googlechrome&logoColor=white)](https://lucacelebrano.me/)
 [![CiteGuard Web](https://img.shields.io/badge/SaaS-CiteGuard_Web-10b981?style=flat-square)](https://lucacelebrano.me/citeguard/)
+[![Apex Mech Survivor 3D](https://img.shields.io/badge/Play_on_GamePix-Apex_Mech_Survivor_3D-22d3ee?style=flat-square)](https://www.gamepix.com/play/apex-mech-survivor-3d)
 [![Apify Store](https://img.shields.io/badge/Apify_Store-4_Cloud_APIs-00a67e?style=flat-square&logo=apify&logoColor=white)](https://apify.com/accessguard-eaa)
 [![PyPI](https://img.shields.io/pypi/v/citeguard-mcp?style=flat-square&label=citeguard-mcp&logo=pypi&logoColor=white)](https://pypi.org/project/citeguard-mcp/)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--0931--3555-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-0931-3555)
@@ -82,7 +83,7 @@ Exploratory *in silico* multiscale reaction-diffusion framework coupling histolo
 
 ### Interactive WebGL Games
 - **[ROCHE LIMIT](https://github.com/Lukecele/roche-limit)** ([Play on Vercel](https://roche-limit-sage.vercel.app/) · [itch.io](https://luca-celebrano.itch.io/roche-limit)) — HTML5 galactic asteroid arena built with PixiJS 8, Rapier2D WASM physics, TypeScript & Vite (100 levels, Roche Limit slingshots, rogue-lite mutations & PWA).
-- **[Apex Mech Survivor 3D](https://playgama.ai/play/h56tssx6cwboj5)** — Mobile-ready 3D horde-survivor built with Three.js (8 Mechs, Hangar progression, global leaderboard, 9 languages).
+- **[Apex Mech Survivor 3D](https://www.gamepix.com/play/apex-mech-survivor-3d)** ([Play on GamePix](https://www.gamepix.com/play/apex-mech-survivor-3d) · [Play on Playgama](https://playgama.ai/play/h56tssx6cwboj5)) — Instant-play 3D roguelite mech arena built with Three.js/WebGL (6.4 MB, desktop & mobile portrait/landscape, Full Manual / Auto-Move + Manual Aim / Smart Auto-Pilot AI, Mythic Weapon Fusions, 3D Hangar & AFK Patrol, 9 languages).
 
 ### Web3 / On-Chain Systems (`@arbincept`) & Upstream PRs
 - **[Arbitrage Inception (`@arbincept`)](https://github.com/arbincept)** — Multi-chain DEX aggregator & on-chain scanners ([`Arb-Inc-All-in-Dex`](https://github.com/arbincept/Arb-Inc-All-in-Dex), [`arbitrage-inc-earn`](https://github.com/arbincept/arbitrage-inc-earn), [`rwa-stock-arbitrage`](https://github.com/arbincept/rwa-stock-arbitrage), [`inception-flap-scanner`](https://github.com/arbincept/inception-flap-scanner), [DefiLlama listing](https://defillama.com/protocol/arbitrage-inc)).
