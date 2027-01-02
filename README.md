@@ -3,10 +3,11 @@
 # Luca Celebrano
 
 **Independent Computational Oncology Researcher · AI Tooling, Scientific Verification & Open-Source Builder**  
-*Naples, Italy · Creator of [CiteGuard](https://lucacelebrano.me/citeguard/), [Paper Pulse](https://github.com/Lukecele/paper-pulse), [AccessGuard](https://github.com/Lukecele/accessguard-eaa) & [GEO/AEO Audit](https://github.com/Lukecele/geo-aeo-llms-audit)*
+*Naples, Italy · Creator of [CiteGuard](https://lucacelebrano.me/citeguard/), [MedTerminal SSM](https://medterminal-ssm.vercel.app/), [Paper Pulse](https://github.com/Lukecele/paper-pulse), [AccessGuard](https://github.com/Lukecele/accessguard-eaa) & [GEO/AEO Audit](https://github.com/Lukecele/geo-aeo-llms-audit)*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lucacelebrano.me-0f172a?style=flat-square&logo=googlechrome&logoColor=white)](https://lucacelebrano.me/)
 [![CiteGuard Web](https://img.shields.io/badge/SaaS-CiteGuard_Web-10b981?style=flat-square)](https://lucacelebrano.me/citeguard/)
+[![MedTerminal SSM](https://img.shields.io/badge/PWA-MedTerminal_SSM_2027-0d9488?style=flat-square)](https://medterminal-ssm.vercel.app/)
 [![Apex Mech Survivor 3D](https://img.shields.io/badge/Play_on_GamePix-Apex_Mech_Survivor_3D-22d3ee?style=flat-square)](https://www.gamepix.com/play/apex-mech-survivor-3d)
 [![Apify Store](https://img.shields.io/badge/Apify_Store-4_Cloud_APIs-00a67e?style=flat-square&logo=apify&logoColor=white)](https://apify.com/accessguard-eaa)
 [![PyPI](https://img.shields.io/pypi/v/citeguard-mcp?style=flat-square&label=citeguard-mcp&logo=pypi&logoColor=white)](https://pypi.org/project/citeguard-mcp/)
@@ -28,6 +29,11 @@ Zero-hallucination citation verification across **Crossref, DataCite/Zenodo, Pub
 - **Web SaaS:** [**CiteGuard Web**](https://lucacelebrano.me/citeguard/) ([Repo](https://github.com/Lukecele/citeguard-web)) — drag-and-drop two-column `.pdf`, `.docx`, `.tex`, Overleaf `.zip`, `.bib`, `.ris`, `.nbib` & `.enw` with Clean `.bib`/`.ris` and Vector PDF Citation Integrity Certificates.
   - Direct tools: [DOI Checker](https://lucacelebrano.me/citeguard/doi-checker/) · [BibTeX Verifier](https://lucacelebrano.me/citeguard/bibtex-verifier/) · [Retraction Checker](https://lucacelebrano.me/citeguard/retraction-checker/) · [For Labs & Medical Writers](https://lucacelebrano.me/citeguard/for-labs/)
 - **MCP Server & CLI:** [**`citeguard-mcp`**](https://github.com/Lukecele/citeguard-mcp) (`uvx citeguard-mcp serve`) — zero-dependency Python core on [PyPI](https://pypi.org/project/citeguard-mcp/), Official MCP Registry, [ELIXIR bio.tools](https://bio.tools/citeguard-mcp), [Glama (Grade A)](https://glama.ai/mcp/servers/Lukecele/citeguard-mcp) & Zenodo ([`10.5281/zenodo.24553129`](https://doi.org/10.5281/zenodo.24553129)).
+
+### MedTerminal SSM 2027 — Italian Medical Specialty Exam PWA
+Mobile-first medical education web app for Italy's national residency exam (**Concorso SSM 2027**): **19 complete clinical manuals** (169 chapters updated to 2025–2027 guidelines, 100% free), **1,134 FSRS-4.5 flashcards**, **1,134 clinical vignettes** (`+1/-0.25`), **Ripasso Fast Top 42**, specialty & university seat score calibration, **12 interactive ECGs**, ABG interpreter, clinical calculators, Cloud Sync, and Anki `.tsv` export.
+
+- **Live Web App:** [**MedTerminal SSM 2027**](https://medterminal-ssm.vercel.app/) *(proprietary web product — source private)*
 
 ### Apify Store — Deterministic Cloud APIs (`MCP`, `n8n` & `Make` Ready)
 Fast, zero-browser Python Actors (`256 MB` RAM) with fair Pay-per-Event billing (failed URLs are logged to KV Store `ERRORS` and never charged):
