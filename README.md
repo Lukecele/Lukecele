@@ -11,7 +11,7 @@
 [![Apex Mech Survivor 3D](https://img.shields.io/badge/Play_on_GamePix-Apex_Mech_Survivor_3D-22d3ee?style=flat-square)](https://www.gamepix.com/play/apex-mech-survivor-3d)
 [![Apify Store](https://img.shields.io/badge/Apify_Store-4_Cloud_APIs-00a67e?style=flat-square&logo=apify&logoColor=white)](https://apify.com/accessguard-eaa)
 [![PyPI](https://img.shields.io/pypi/v/citeguard-mcp?style=flat-square&label=citeguard-mcp&logo=pypi&logoColor=white)](https://pypi.org/project/citeguard-mcp/)
-[![AI-Atlas](https://aiatlas.site/api/badge/Lukecele)](https://aiatlas.site/u/Lukecele)
+[![AI-Atlas](https://img.shields.io/badge/AI--Atlas-82.5%2F100_%C2%B7_%239_Global_%C2%B7_%231_Italy-6366f1?style=flat-square)](https://aiatlas.site/u/Lukecele)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--0931--3555-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-0931-3555)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=-zijMuQAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Luca_Celebrano-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luca-celebrano/)
