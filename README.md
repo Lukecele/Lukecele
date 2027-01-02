@@ -11,6 +11,7 @@
 [![Apex Mech Survivor 3D](https://img.shields.io/badge/Play_on_GamePix-Apex_Mech_Survivor_3D-22d3ee?style=flat-square)](https://www.gamepix.com/play/apex-mech-survivor-3d)
 [![Apify Store](https://img.shields.io/badge/Apify_Store-4_Cloud_APIs-00a67e?style=flat-square&logo=apify&logoColor=white)](https://apify.com/accessguard-eaa)
 [![PyPI](https://img.shields.io/pypi/v/citeguard-mcp?style=flat-square&label=citeguard-mcp&logo=pypi&logoColor=white)](https://pypi.org/project/citeguard-mcp/)
+[![AI-Atlas](https://img.shields.io/badge/AI--Atlas-%2316_Global_%C2%B7_%231_Italy-6366f1?style=flat-square)](https://getaiatlas.com/u/Lukecele)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--0931--3555-a6ce39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-0931-3555)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=-zijMuQAAAAJ)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Luca_Celebrano-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luca-celebrano/)
@@ -44,6 +45,20 @@ Fast, zero-browser Python Actors (`256 MB` RAM) with fair Pay-per-Event billing 
 | **AccessGuard (EAA)** | Deterministic European Accessibility Act (EAA) & WCAG 2.1 AA auditor for websites and PDFs in English & Italian, with 0–100 scores and code-level remediation | [**Run on Apify**](https://apify.com/accessguard-eaa/accessguard-eaa) · [EN Example](https://apify.com/accessguard-eaa/accessguard-eaa/examples/audit-website-en) · [IT Example](https://apify.com/accessguard-eaa/accessguard-eaa/examples/audit-website-it) | [`accessguard-eaa`](https://github.com/Lukecele/accessguard-eaa) |
 | **CiteGuard API** | Bulk verification for DOIs, PMIDs, arXiv IDs, BibTeX/RIS/LaTeX text & public PDF URLs with concurrent lookup and BibTeX/RIS export | [**Run on Apify**](https://apify.com/accessguard-eaa/citeguard-apify) · [DOI/Retraction Example](https://apify.com/accessguard-eaa/citeguard-apify/examples/verify-dois-fake-citations-retractions) · [BibTeX Example](https://apify.com/accessguard-eaa/citeguard-apify/examples/audit-bibtex-markdown-references) | [`citeguard-apify`](https://github.com/Lukecele/citeguard-apify) |
 | **Paper Pulse API** | Searches PubMed, PMC, bioRxiv, medRxiv & Research Square via Europe PMC and extracts sample sizes ($N$), HR, OR, $p$-values, 95% CIs, biomarkers & BibTeX | [**Run on Apify**](https://apify.com/accessguard-eaa/paper-pulse-apify) · [EGFR Example](https://apify.com/accessguard-eaa/paper-pulse-apify/examples/egfr-resistance-pubmed-metrics) · [ctDNA Preprints](https://apify.com/accessguard-eaa/paper-pulse-apify/examples/ctdna-mrd-preprints-biorxiv-medrxiv) | [`paper-pulse-apify`](https://github.com/Lukecele/paper-pulse-apify) |
+
+---
+
+## AI Systems, Computer Vision, MLOps, Agents & Causal ML (From Scratch)
+
+Zero-bloat, verifiable scientific AI engines built from first principles in **C11** and **pure NumPy/stdlib** with analytical gradient checks (`< 1e-9`), real NCI GDC TCGA / clinical cohorts, and deterministic CI test suites:
+
+| Project | Domain | Highlights | Repository |
+| :--- | :--- | :--- | :--- |
+| **[MedKernel Runtime](https://github.com/Lukecele/medkernel-runtime)** | **AI Systems & Edge C11** | From-scratch C11 FP32/INT8/INT4 (`Q4_0`) quantized inference runtime, static ML graph compiler with liveness arena planning, zero-dep `.safetensors` I/O, SHA-256 hash-chained verifiable execution receipts & live `gcc -O3` AOT parity (`52` tests) | [`medkernel-runtime`](https://github.com/Lukecele/medkernel-runtime) |
+| **[HistoVision-UNet](https://github.com/Lukecele/histovision-unet)** | **Computer Vision / Pathology** | From-scratch Im2Col Conv2D, 2-level `MultiScaleUNet2D` (BCE+Dice), `MiniViT2D`, exact D4 dihedral TTA equivariance (`< 1e-12`), Beer-Lambert + Watershed nuclei splitting & real NCI GDC TCGA-LUAD H&E patches | [`histovision-unet`](https://github.com/Lukecele/histovision-unet) |
+| **[ClinWatch MLOps](https://github.com/Lukecele/clinwatch-mlops)** | **MLOps & EU AI Act** | Clinical ML serving gateway, SHA-256 model registry, canary/shadow router with circuit breaker, PSI/KS/JSD drift observability, analytical-backprop online retraining (`Brier 0.0709 -> 0.0463`) & SQLite experiment tracker | [`clinwatch-mlops`](https://github.com/Lukecele/clinwatch-mlops) |
+| **[EvidenceLoop Agent](https://github.com/Lukecele/evidenceloop-agent)** | **AI Agents & NLP** | Autonomous multi-agent claim verifier with from-scratch BPE tokenizer, hybrid BM25+/SVD RAG, pure-NumPy `CrossAttentionEntailmentNet`, OpenAI/Anthropic tool-calling adapters & 72-claim ablation (`37.5% -> 90.3%`, hallucination `-72%`) | [`evidenceloop-agent`](https://github.com/Lukecele/evidenceloop-agent) |
+| **[CausalClin Stats](https://github.com/Lukecele/causalclin-stats)** | **Causal ML & Data Science** | Pure-NumPy Dragonnet Neural CATE with Targeted Regularization (`-72.0%` PEHE vs linear T-Learner), Cross-Fitted AIPW, E-Values/Rosenbaum sensitivity bounds, Aalen-Johansen Competing Risks & falsification battery | [`causalclin-stats`](https://github.com/Lukecele/causalclin-stats) |
 
 ---
 
